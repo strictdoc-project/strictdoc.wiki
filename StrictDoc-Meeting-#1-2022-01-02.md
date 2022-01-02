@@ -24,5 +24,3 @@ As per this comment: https://github.com/doorstop-dev/doorstop/issues/361#issueco
 ## Outcome
 
 We might want to focus on the baselining feature for the moment.
-
-## AOB
