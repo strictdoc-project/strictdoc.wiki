@@ -19,8 +19,9 @@ As per this comment: https://github.com/doorstop-dev/doorstop/issues/361#issueco
 
 ## Design Web UI Backend #566 discussion:
 
-- Format for exchanging data between client and server
+- Format for exchanging data between client and server is not clear.
 
 ## Outcome
 
-We might want to focus on the baselining feature for the moment.
+We want to focus on the baselining feature for the moment. A CLI command that compares two versions of the same SDoc document.
+
